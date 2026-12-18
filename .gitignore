@@ -1,0 +1,14 @@
+# python junk
+__pycache__/
+*.pyc
+.venv/
+
+# training outputs and model weights, too big for github
+outputs/
+test_run/
+*.safetensors
+*.bin
+*.pt
+
+# notebook checkpoints
+.ipynb_checkpoints/
